@@ -1,4 +1,5 @@
 To do (can't edit projects here)
 
-Fix help messages for ;question
-Post a message to mod channel when a second person tries to join the report room
+Fix help messages for ;question　　
+Post a message to mod channel when a second person tries to join the report room　　
+If someone assigns a question, they can also mark it as answered
