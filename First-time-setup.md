@@ -37,7 +37,7 @@ To start the tracking of stats, type `;stats` in any channel.
 
 To see more information, [go here](https://github.com/ryry013/Rai#stats)
 
-### Other modules
+## Other modules
 
 That's the end of the main setup.  A few other modules that you might be interested in:
 
