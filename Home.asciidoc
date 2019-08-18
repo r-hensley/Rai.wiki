@@ -1,4 +1,4 @@
- Hello, thank you for inviting Rai to your server!  (If you haven't  yet, click here: https://discordapp.com/oauth2/authorize?client_id=270366726737231884&scope=bot&permissions=27776).
+Hello, thank you for inviting Rai to your server!  (If you haven't  yet, click here: https://discordapp.com/oauth2/authorize?client_id=270366726737231884&scope=bot&permissions=27776).
 
 Following will be the steps on how to setup Rai for first time use.  The default prefix for Rai is `;`.  This can be changed by typing `;set_prefix <desired prefix>`.  
 
