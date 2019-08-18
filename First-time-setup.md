@@ -6,9 +6,16 @@ Following will be the steps on how to setup Rai for first time use.  The default
 
 The first thing you'll want to do is setup a mod channel for Rai to send important messages to.  This can be done by typing `;set_mod_channel` inside whatever channel you wish Rai to send important messages if it ever has any.  
 
-The admin commands of Rai can be used first by anyone who has the `Administrator` permission.  If you wish to assign a second role, type `;set_mod_role <name of role>`.  Members with this role will be able to use the administration commands.  
+Next, admin commands can be used by anyone who has the `Administrator` permission.  If you wish to assign a second role, type `;set_mod_role <name of role>`.  Members with this role will be able to use the administration commands.  
 
-There's also an optional submod role/channel setting.  Submods can, using special commands, 1) mute users, 2) pin messages, 3) delete messages (leaves a log of the deletion in the submod channel), and 4) ban any user that has joined within the last hour.  This can be setup with `;set_submod_role <role name>` and `;set_submod_channel`.  
+There's also an optional submod role/channel setting.  Submods can, using special commands:
+
+ - Mute users
+ - Pin messages
+ - Delete messages (leaves a log of the deletion in the submod channel)
+ - Ban any user that has joined within the last hour.  
+
+This can be setup with `;set_submod_role <role name>` and `;set_submod_channel`.  
 
 ## Two other important modules
 
