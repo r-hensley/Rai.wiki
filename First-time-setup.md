@@ -36,10 +36,17 @@ To see more information, [go here](https://github.com/ryry013/Rai#logging)
 ### Stats keeping
 
 Rai can keep track of user stats for public viewing for the last 30 days.  Rai tracks: 
- - Number of messages sent, most popular channels
- - Which languages you're using the most (this part is very imperfect code for short messages)
- - Most used emojis
- - Number of hours in the voice channels.  
+ - For a user (view with `;u`):
+   - Number of messages sent
+   - Your most used channels
+   - Which languages you're using the most (this part is very imperfect code for short messages)
+   - Most used emojis
+   - Number of hours in the voice channels.  
+ - For the server:
+   - The most active members of the server (view with `;lb`)
+   - The most active members of a certain channel (view with `;chlb`)
+   - The most active members in voice (view with `;vlb`)
+
 To start the tracking of stats, type `;stats` in any channel.  
 
 To see more information, [go here](https://github.com/ryry013/Rai#stats)
