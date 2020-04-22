@@ -24,9 +24,9 @@ This can be setup with `;set_submod_role <role name>` and `;set_submod_channel`.
 Rai can log a variety of things that might be of an interest to moderators to watch.  Each module can be enabled/disabled separately, and each can have it's own logging channel set independently.  The things you can log are:
 
 - Deleted / edited messages (`;deletes`, `;edits`)
-- Joins / leaves (`;welcomes`/`;joins`, `;leaves`)
-  - Detection of which invite link a user used to join the server (`;invites`)
-  - Readdition of roles to users who have left the server before and rejoin (`;readd_roles`)
+- Joins / leaves (`;joins`, `;leaves`)
+  - Detection of which invite link a user used to join the server (`;joins invites`)
+  - Readdition of roles to users who have left the server before and rejoin (`;joins readd_roles`)
 - Nickname / username changes (`;nicknames`)
 - Deleted reactions (so users can't react an insult and then clear it) (`;reactions`)
 - Kicks / bans (`;kicks`, `;bans)
